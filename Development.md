@@ -4,6 +4,7 @@ Follow these steps to get involved in development!
 Please note, following this is **not necessary** if you only want to play the game with the existing mod!
   
 To learn more about editing and writing flowscript, see the [Intro to Scripting](https://docs.shrinefox.com/flowscript/intro-to-scripting) guide.  
+Or, to report a bug or request a feature, [open an issue here](https://github.com/ShrineFox/Persona-5-Mod-Menu/issues).
   
 ![Image of ModMenuBuilder program](https://i.imgur.com/mMTTcI3.png)  
 # Using a Text Editor
