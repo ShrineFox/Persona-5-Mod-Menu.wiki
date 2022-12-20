@@ -1,4 +1,4 @@
-Once you have followed the steps on the Installation page, you should have the Mod Menu working in-game.  
+Once you have followed the steps on the **[Installation](https://github.com/ShrineFox/Persona-5-Mod-Menu/wiki/Installation) page**, you should have the Mod Menu working in-game.  
 Perhaps you have ideas for improvements such as bugfixes or new features, or you want to customize the menu for your own purposes.  
 Follow these steps to get involved in development!  
 Please note, following this is **not necessary** if you only want to play the game with the existing mod!
