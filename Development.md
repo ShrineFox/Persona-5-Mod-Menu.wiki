@@ -11,7 +11,7 @@ Please note, following this is **not necessary** if you only want to play the ga
 This is the most simple and straightforward way to edit the menu.
 1. Download ``ModMenuBuilder.zip`` from the latest release and unzip it.
 2. Download and install [Notepad++](https://notepad-plus-plus.org/downloads/).
-3. Download and extract ``AtlusScriptTools.zip``.
+3. Download and extract ``[AtlusScriptTools.zip](https://drive.google.com/file/d/1OYqS2CGJYVgOnCbgfJXTWAx9jopLMYaq/view?usp=share_link)``.
 4. Run ``ModMenuBuilder.exe`` from the extracted  ``ModMenuBuilder`` folder.
 5. In the ModMenuBuilder window, specify the path to ``AtlusScriptCompiler.exe`` from the extracted ``AtlusScriptTools`` folder.
 6. Also specify the path to the ``EN.CPK`` folder of the mod, found at ``Reloaded-II\Mods\p5rpc.misc.modmenu\P5REssentials\CPK\EN.CPK``.
