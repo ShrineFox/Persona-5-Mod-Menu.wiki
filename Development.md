@@ -32,6 +32,7 @@ You may want to use this method to edit and debug the Builder code itself, or to
   Run in Release mode to have the existing ``.flow``/``.msg`` in the ``/bin/Release/Scripts`` solution take precedent.
 
 # Contributing to this Repository
+If you fixed a bug, or want to add a feature/improvement to the official menu, follow these steps!
 1. Make a fork of this repository.
 2. Clone your fork using [Github Desktop](https://desktop.github.com/).
 3. Replace the ``.flow``/``.msg`` files with your edited ones from your ``Scripts`` folder.
